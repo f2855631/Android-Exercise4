@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Quadrant</string>
+    <string name="message1_txt">Text composable</string>
+    <string name="message2_txt">Displays text and follows the recommended Material Design guidelines.</string>
+    <string name="message3_txt">Image composable</string>
+    <string name="message4_txt">Creates a composable that lays out and draws a given Painter class object.</string>
+    <string name="message5_txt">Row composable</string>
+    <string name="message6_txt">A layout composable that places its children in a horizontal sequence.</string>
+    <string name="message7_txt">Column composable</string>
+    <string name="message8_txt">A layout composable that places its children in a vertical sequence.</string>
+</resources>
